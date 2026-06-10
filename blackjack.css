@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    background: radial-gradient(circle, #0f6b2d 0%, #084421 60%, #032611 100%);
+    color: white;
+    margin: 0;
+    min-height: 100vh;
+    padding-top: 20px;
+}
+
+h1 {
+    color: gold;
+    font-size: 48px;
+    text-shadow: 2px 2px 8px black;
+}
+
+h2, h3 {
+    text-shadow: 1px 1px 5px black;
+}
+
+#coins {
+    color: gold;
+    font-weight: bold;
+}
+
+/* CARDS */
+#dealer-cards img,
+#your-cards img {
+    height: 175px;
+    width: 125px;
+    margin: 3px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.8);
+}
+
+#dealer-cards,
+#your-cards {
+    min-height: 190px;
+}
+
+/* BUTTONS */
+button {
+    width: 130px;
+    height: 55px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    margin: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+/* COLORS */
+#hit { background: #28a745; color: white; }
+#stay { background: #dc3545; color: white; }
+#restart { background: gold; color: black; }
+#double { background: #ff8c00; color: white; }
+#split { background: #1e90ff; color: white; }
+
+#results {
+    font-size: 32px;
+    font-weight: bold;
+    color: gold;
+    text-shadow: 2px 2px 10px black;
+    margin-top: 20px;
+}
+#allin {
+    width: 130px;
+    height: 55px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 10px;
+    margin: 10px;
+    cursor: pointer;
+    transition: 0.2s;
+
+    background-color: #8b0000; /* tumepunane */
+    color: white;
+}
+
+#allin:hover {
+    background-color: #a30000;
+    transform: scale(1.05);
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Black Jack</title>
+    <link rel="stylesheet" href="blackjack.css">
+    <script src="blackjack.js"></script>
+</head>
+
+<body>
+    <h1>BLACKJACK</h1>
+
+    <h2>💰 Coins: <span id="coins">1000</span></h2>
+    <h3>🎲 Bet: 100 Coins</h3>
+
+    <h2>Dealer: <span id="dealer-sum"></span></h2>
+    <div id="dealer-cards">
+        <img id="hidden" src="./cards/BACK.png">
+    </div>
+
+    <h2>You: <span id="your-sum"></span></h2>
+    <div id="your-cards"></div>
+
+    <br>
+
+    <button id="hit">Hit</button>
+    <button id="stay">Stay</button>
+    <button id="restart">Play Again</button>
+    <button id="double">Double Down</button>
+    <button id="split">Split</button>
+    <button id="allin">All In</button>
+
+    <p id="results"></p>
+</body>
+</html>
